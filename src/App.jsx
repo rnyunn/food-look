@@ -3,15 +3,7 @@ import DomeGallery from './component/DomeGallery';
 
 export default function App() {
   return (
-    <div
-      style={{
-        width: '100%',
-        height: '100dvh',
-        minHeight: '100svh',
-        overflow: 'hidden',
-        position: 'relative',
-      }}
-    >
+    <div style={{ width: '100vw', height: '100vh' }}>
       <DomeGallery />
     </div>
   );
