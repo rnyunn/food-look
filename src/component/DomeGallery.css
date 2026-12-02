@@ -214,18 +214,14 @@ main.sphere-main {
 /* 放大图片尺寸自动适应屏幕 */
 
 .viewer .frame {
-  width: min(
-    600px,
-    calc(100vw - 32px),
-    calc(100dvh - 32px)
-  );
-
-  height: min(
-    600px,
-    calc(100vw - 32px),
-    calc(100dvh - 32px)
-  );
-
+  width: min(600px, calc(100vw - 32px), calc(100dvh - 32px));
+  height: min(600px, calc(100vw - 32px), calc(100dvh - 32px));
+  flex: 0 1 auto;
+  aspect-ratio: 1;
+  border-radius: var(--enlarge-radius, 32px);
+  display: flex;
+  overflow: hidden;
+}
   aspect-ratio: 1;
 
   border-radius: var(--enlarge-radius, 32px);
